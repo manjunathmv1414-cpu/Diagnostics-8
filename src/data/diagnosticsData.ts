@@ -1,15 +1,27 @@
+import heroLabImg from '../assets/images/hero_lab_specialist_1795431666060.jpg';
+import bloodLabImg from '../assets/images/blood_lab_collection_1795431668393.jpg';
+import phlebotomyImg from '../assets/images/phlebotomy_care_1795431677204.jpg';
+import ultrasoundImg from '../assets/images/ultrasound_studio_1795431666964.jpg';
+import xrayImg from '../assets/images/xray_radiology_suite_1795431668736.jpg';
+import ecgImg from '../assets/images/cardiac_ecg_suite_1795431667043.jpg';
+import tmtImg from '../assets/images/cardiac_tmt_suite_1795431668274.jpg';
+import preventiveImg from '../assets/images/preventive_health_editorial_1795431668548.jpg';
+import receptionImg from '../assets/images/centre_reception_lounge_1795431669352.jpg';
+import doctorPathologistImg from '../assets/images/doctor_pathologist_portrait_1795431668565.jpg';
+import doctorRadiologistImg from '../assets/images/doctor_radiologist_portrait_1795431669135.jpg';
+
 export const IMAGES = {
-  heroLab: '/src/assets/images/hero_lab_specialist_1795431666060.jpg',
-  bloodLab: '/src/assets/images/blood_lab_collection_1795431668393.jpg',
-  phlebotomy: '/src/assets/images/phlebotomy_care_1795431677204.jpg',
-  ultrasound: '/src/assets/images/ultrasound_studio_1795431666964.jpg',
-  xray: '/src/assets/images/xray_radiology_suite_1795431668736.jpg',
-  ecg: '/src/assets/images/cardiac_ecg_suite_1795431667043.jpg',
-  tmt: '/src/assets/images/cardiac_tmt_suite_1795431668274.jpg',
-  preventive: '/src/assets/images/preventive_health_editorial_1795431668548.jpg',
-  reception: '/src/assets/images/centre_reception_lounge_1795431669352.jpg',
-  doctorPathologist: '/src/assets/images/doctor_pathologist_portrait_1795431668565.jpg',
-  doctorRadiologist: '/src/assets/images/doctor_radiologist_portrait_1795431669135.jpg',
+  heroLab: heroLabImg,
+  bloodLab: bloodLabImg,
+  phlebotomy: phlebotomyImg,
+  ultrasound: ultrasoundImg,
+  xray: xrayImg,
+  ecg: ecgImg,
+  tmt: tmtImg,
+  preventive: preventiveImg,
+  reception: receptionImg,
+  doctorPathologist: doctorPathologistImg,
+  doctorRadiologist: doctorRadiologistImg,
 } as const;
 
 export const CENTRE_CONTACT = {
