@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+@theme {
+  --color-berry: #7D1238;
+  --color-berry-dark: #4A0A21;
+  --color-berry-deep: #290512;
+  --color-rose: #B63154;
+  --color-rose-hover: #992544;
+  --color-lavender: #777DA7;
+  --color-lavender-soft: #EEF0F7;
+  --color-mint: #94C9A9;
+  --color-mint-soft: #EDF7F1;
+  --color-lime: #C6ECAE;
+  --color-lime-soft: #F3FBE9;
+  --color-canvas: #FCFBF9;
+  --color-surface: #F5F2F3;
+  --color-ink: #1D1519;
+  --color-ink-muted: #5C4E55;
+
+  --font-display: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-serif: "Lora", Georgia, serif;
+  --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    color: var(--color-ink);
+    background-color: var(--color-canvas);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  :focus-visible {
+    outline: 2px solid #B63154;
+    outline-offset: 2px;
+  }
+}
+
+@keyframes ecgTrace {
+  0% {
+    stroke-dashoffset: 1200;
+  }
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes scanRotate {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-ecg-trace {
+  stroke-dasharray: 1200;
+  animation: ecgTrace 7s linear infinite;
+}
+
+.animate-scan-slow {
+  animation: scanRotate 48s linear infinite;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-ecg-trace,
+  .animate-scan-slow {
+    animation: none;
+  }
+}
